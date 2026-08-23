@@ -1,0 +1,74 @@
+/* Container principal da página do projeto */
+.project_details {
+  padding: 2em;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Espaçamentos gerais dos textos internos */
+.project_details h1,
+.project_details h2,
+.project_details p {
+  margin-bottom: 0.5em;
+}
+
+/* Estilização do título principal */
+.project_details h1 {
+  background-color: #222;
+  color: #ffbb33;
+  padding: 0.4em;
+  margin: 0; /* Remove margens extras que desalinhavam o topo */
+}
+
+/* Destaque para as etiquetas (Categoria:, Total:, etc.) */
+.project_details span { 
+  font-weight: bold;
+  display: inline-block;
+  margin-right: 0.3em;
+}
+
+/* Container que junta o Título e o Botão "Editar" lado a lado */
+.details_container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center; /* Alinha o botão verticalmente com o título */
+  flex-wrap: wrap;
+  gap: 1em;
+  border-bottom: 1px solid #7a7a7a;
+  margin-bottom: 1.2em;
+  padding-bottom: 1.2em;
+}
+
+/* Bloco que exibe os dados do projeto (Categoria, Orçamento, etc) */
+/* Corrigido para "project_info" em minúsculo para bater com os padrões do curso */
+.project_info {
+  width: 100%;
+  display: flex;
+  flex-direction: column; /* Força os parágrafos a ficarem um embaixo do outro */
+}
+
+/* Container do formulário de serviços adicionais */
+.service_form_container {
+  border-bottom: 1px solid #7a7a7a;
+  margin-bottom: 1.2em;
+  padding-bottom: 1.2em;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+/* Estilização do Botão Geral */
+.btn {
+  background-color: #222;
+  color: #fff;
+  padding: 0.5em 1em;
+  text-decoration: none;
+  transition: 0.5s;
+  cursor: pointer;
+  max-height: 40px;
+  border: none;
+}
+
+.btn:hover {
+  color: #ffbb33;
+}
